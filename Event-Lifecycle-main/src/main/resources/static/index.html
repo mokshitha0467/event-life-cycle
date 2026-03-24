@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Ticketing Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Event Lifecycle & Ticketing</h1>
+
+        <div class="card">
+            <h2>Login</h2>
+            <input type="email" id="email" placeholder="Enter Email">
+            <input type="password" id="password" placeholder="Enter Password">
+            
+            <select id="role">
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+            </select>
+
+            <button onclick="login()">Login</button><br><br>
+            <button onclick="window.location.href='signup.html'">Signup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

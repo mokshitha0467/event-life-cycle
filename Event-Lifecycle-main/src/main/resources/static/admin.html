@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>🧑‍💼 Admin - Manage Events</h2>
+</div>
+
+<div class="card admin-form">
+    <h3>Create Event</h3>
+    <input type="text" id="title" placeholder="Event Title">
+    <input type="text" id="location" placeholder="Location">
+    <input type="date" id="date">
+    <input type="number" id="seats" placeholder="Total Seats">
+    <input type="number" id="price" placeholder="Ticket Price">
+    <button onclick="createEvent()">Create Event</button>
+</div>
+
+<div id="adminEvents"></div>
+
+<script src="script.js"></script>
+<script>
+    loadEventsAdmin();
+</script>
+</body>
+</html>
